@@ -2,8 +2,9 @@
   "manifest_version": 3,
   "name": "Overleaf Comment Exporter",
   "version": "0.1.0",
+  "version_name": "0.1.0 Chrome port",
   "description": "Export Overleaf review comments as CSV or XLSX.",
-  "homepage_url": "https://github.com/nmady/OverleafCommentExporter",
+  "homepage_url": "https://github.com/dafraile/overleaf-comment-exporter-chrome",
   "permissions": ["activeTab"],
   "host_permissions": ["https://www.overleaf.com/*"],
   "icons": {
@@ -22,14 +23,5 @@
       "js": ["dist/content.js"],
       "run_at": "document_idle"
     }
-  ],
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "overleaf-comment-exporter@nmady.github.io",
-      "strict_min_version": "140.0",
-      "data_collection_permissions": {
-        "required": ["none"]
-      }
-    }
-  }
+  ]
 }

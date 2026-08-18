@@ -10,7 +10,6 @@ Run from extension directory:
 cd extension
 npm run typecheck
 npm run build
-npm run lint:firefox
 npm run validate:release
 ```
 
@@ -18,13 +17,13 @@ Expected outcomes:
 
 - TypeScript typecheck passes.
 - Bundles are regenerated in extension/dist.
-- web-ext lint completes without errors.
-- Packaged artifact is generated in extension/web-ext-artifacts.
+- The manifest and bundles pass the packaging checks.
+- A packaged artifact is generated in `extension/chrome-artifacts`.
 
-## 2. Manual Firefox Smoke Test
+## 2. Manual Chrome Smoke Test
 
-1. Open about:debugging in Firefox.
-2. Load [extension/manifest.json](extension/manifest.json) as a temporary add-on.
+1. Open `chrome://extensions` in Chrome and enable Developer mode.
+2. Click **Load unpacked** and select the `extension` directory.
 3. Open an Overleaf project with multiple review threads.
 4. Open the Review panel.
 5. Export CSV and verify:
@@ -57,4 +56,4 @@ Before release, verify:
 
 - [README.md](README.md) matches actual output columns and user flow.
 - [PRIVACY.md](PRIVACY.md) matches real data behavior.
-- [AMO_RELEASE_CHECKLIST.md](AMO_RELEASE_CHECKLIST.md) matches current package scripts.
+- [CHROME_RELEASE_CHECKLIST.md](CHROME_RELEASE_CHECKLIST.md) matches current package scripts.

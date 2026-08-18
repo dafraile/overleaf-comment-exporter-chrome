@@ -1,0 +1,18 @@
+Overleaf Comment Exporter for Chrome
+
+This project is a Chrome Manifest V3 port of Overleaf Comment Exporter:
+https://github.com/nmady/OverleafCommentExporter
+
+Original work copyright (c) 2026 Nadia M. Ady.
+Chrome port modifications copyright (c) 2026 David Fraile Navarro.
+
+Both the original work and the Chrome port are distributed under the MIT
+License reproduced in LICENSE.
+
+Chrome-specific modifications include:
+
+- removal of Firefox-only Gecko manifest metadata;
+- Chrome-focused installation, packaging, and release documentation; and
+- Chrome Web Store-compatible packaging automation.
+
+The original project citation is retained in README.md and CITATION.cff.

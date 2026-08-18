@@ -26,8 +26,8 @@ Overleaf may virtualize long review lists. Ensure the Review panel is open and r
 
 ## How do I test a change before release?
 
-Follow [TESTING.md](TESTING.md) and run the release checks listed in [AMO_RELEASE_CHECKLIST.md](AMO_RELEASE_CHECKLIST.md).
+Follow [TESTING.md](TESTING.md) and run the release checks listed in [CHROME_RELEASE_CHECKLIST.md](CHROME_RELEASE_CHECKLIST.md).
 
 ## Where should I report bugs?
 
-Use the project issue tracker at https://github.com/nmady/OverleafCommentExporter and include browser version, reproduction steps, and redacted evidence.
+Use this port's issue tracker at https://github.com/dafraile/overleaf-comment-exporter-chrome/issues and include the Chrome version, reproduction steps, and redacted evidence. For issues reproducible in the original Firefox extension, also consider reporting them upstream at https://github.com/nmady/OverleafCommentExporter/issues.

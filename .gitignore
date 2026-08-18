@@ -15,6 +15,7 @@ node_modules/
 extension/node_modules/
 extension/dist/
 extension/web-ext-artifacts/
+extension/chrome-artifacts/
 
 # Logs and editor artifacts
 *.log

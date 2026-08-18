@@ -42,4 +42,6 @@ Overleaf Comment Exporter processes data locally in your browser to help you exp
 
 ## Contact
 
-Project repository: https://github.com/nmady/OverleafCommentExporter
+Chrome port repository: https://github.com/dafraile/overleaf-comment-exporter-chrome
+
+Original project: https://github.com/nmady/OverleafCommentExporter

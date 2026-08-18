@@ -1,6 +1,6 @@
-# AMO Listing Screenshots
+# Chrome Web Store Listing Screenshots
 
-Capture and place review screenshots for AMO submission in this folder locally.
+Capture and place review screenshots for Chrome Web Store submission in this folder locally.
 
 Suggested captures:
 
@@ -13,4 +13,3 @@ Recommended format:
 - PNG or JPG
 - At least 1280x800
 - Avoid personal/private document content
-

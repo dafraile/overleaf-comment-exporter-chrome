@@ -7,7 +7,7 @@ Thank you for contributing to Overleaf Comment Exporter.
 - Prioritize correctness and reproducibility over feature volume.
 - Keep behavior changes separate from readability/documentation changes.
 - Preserve extracted text exactly as rendered by Overleaf. Avoid whitespace normalization in export fields.
-- Keep Firefox and AMO compatibility in mind for all changes.
+- Keep Chrome Manifest V3 and Chrome Web Store compatibility in mind for all changes.
 
 ## Development Setup
 
@@ -20,7 +20,7 @@ npm install
 npm run build
 ```
 
-3. Load the extension temporarily in Firefox using about:debugging and [extension/manifest.json](extension/manifest.json).
+3. Open `chrome://extensions`, enable Developer mode, and load the `extension` directory unpacked.
 
 ## Branch and Commit Guidance
 
@@ -53,7 +53,7 @@ npm run validate:release
 
 ## Testing Expectations
 
-- Follow [TESTING.md](TESTING.md) for both scripted checks and manual Firefox smoke tests.
+- Follow [TESTING.md](TESTING.md) for both scripted checks and manual Chrome smoke tests.
 - For extraction changes, test on an Overleaf project with multiple threads and replies.
 
 ## Reporting Issues
@@ -61,7 +61,7 @@ npm run validate:release
 When filing an issue, include:
 
 - Browser version.
-- Whether extension is AMO-installed or temporary-loaded.
+- Whether the extension is Chrome Web Store-installed or loaded unpacked.
 - Steps to reproduce.
 - Expected result and observed result.
 - Redacted screenshots or sample outputs when possible.
